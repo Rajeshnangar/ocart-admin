@@ -1,0 +1,9 @@
+.toolbar, .pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+input, select, button { border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px 12px; background: #fff; font: inherit; }
+input { flex: 1; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+th, td { text-align: left; padding: 14px 10px; border-bottom: 1px solid #e5e7eb; }
+th { color: #6b7280; font-weight: 500; }
+.badge { padding: 4px 10px; border-radius: 12px; font-size: 13px; }
+.ok { background: #dcfce7; color: #15803d; }
+.out { background: #fee2e2; color: #b91c1c; }
