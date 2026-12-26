@@ -19,28 +19,25 @@
     </tr>
   </thead>
   <tbody>
+    @for (product of products(); track product.id) { 
     <tr>
-      <td>Denim Jacket</td>
-      <td>Men</td>
-      <td>₹2,499</td>
-      <td>25</td>
-      <td><span class="badge ok">In stock</span></td>
+      <td>{{product.name}}</td>
+      <td>{{product.category}}</td>
+      <td>{{product.price | currency : 'INR' : 'symbol' : '1.0-0'}}</td>
+      <td>{{product.stock | number : '1.0-0'}}</td>
+      <td>
+        @if (product.stock > 0) {
+          <span class="badge ok">In stock</span>
+        } @else {
+          <span class="badge out">Out of stock</span>
+        }
+      </td>
       <td>
         <button title="Edit"><i class="bi bi-pencil"></i></button>
         <button title="Delete"><i class="bi bi-trash"></i></button>
       </td>
     </tr>
-    <tr>
-      <td>Summer Dress</td>
-      <td>Women</td>
-      <td>₹1,799</td>
-      <td>0</td>
-      <td><span class="badge out">Out of stock</span></td>
-      <td>
-        <button title="Edit"><i class="bi bi-pencil"></i></button>
-        <button title="Delete"><i class="bi bi-trash"></i></button>
-      </td>
-    </tr>
+    }
   </tbody>
 </table>
 
